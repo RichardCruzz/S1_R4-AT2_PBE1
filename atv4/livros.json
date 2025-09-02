@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "titulo": "Dom Quixote",
+        "autor": "Miguel de Cervantes",
+        "ano": 1605
+    },
+    {
+        "id": 2,
+        "titulo": "Os Miseráveis",
+        "autor": "Victor Hugo",
+        "ano": 1862 
+    },
+    {
+        "id": 3,
+        "titulo": "O Primo Basílio",
+        "autor": "José Maria de Eça de Queirós",
+        "ano": 1878
+    },
+    {
+        "id": 4,
+        "titulo": "Grande Sertão: Veredas",
+        "autor": "João Guimarães Rosa",
+        "ano": 1956
+    },
+    {
+        "id": 5,
+        "titulo": "Cem Anos de Solidão",
+        "autor": "Gabriel García Márquez",
+        "ano": 1967
+    }
+]

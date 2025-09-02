@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nome": "Show sertanejo",
+        "data": "2025-10-10"
+    },
+    {
+        "id": 2,
+        "nome": "Curso TI",
+        "data": "2025-10-15"
+    },
+    {
+        "id": 3,
+        "nome": "Palestra sobre DS",
+        "data": "2025-10-02"
+    },
+    {
+        "id": 4,
+        "nome": "Reunião entre amigos",
+        "data": "2025-10-10"
+    },
+    {
+        "id": 5,
+        "nome": "Culto",
+        "data": "2025-10-01"
+    }
+]

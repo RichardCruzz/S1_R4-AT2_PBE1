@@ -1,0 +1,28 @@
+[
+    { 
+        "id": 1, 
+        "nome": "Cloves Silva", 
+        "email": "cloves.silva@gmail.com"
+    },
+    { 
+        "id": 2, 
+        "nome": "Patrick Costa", 
+        "email": "patrick.costa@gmail.com"
+    },
+    { 
+        "id": 3, 
+        "nome": "Richard Mendes", 
+        "email": "richard.mendes@gmail.com"
+     },
+    { 
+        "id": 4, 
+        "nome": "Izaias Rocha", 
+        "email": "izaias.rocha@egmail.com" 
+    },
+    { 
+        "id": 5, 
+        "nome": "ana Lima", 
+        "email": "ana.lima@gmail.com" 
+    }
+  ]
+  
